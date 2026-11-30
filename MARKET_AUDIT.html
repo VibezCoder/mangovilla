@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Mango Villa — Market Positioning & SEO Audit</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --canopy: #182A20;
+    --saffron: #DD9E5E;
+    --saffron-deep: #C67C26;
+    --paper: #F7F5F0;
+    --text: #1A1A1A;
+    --muted: #6B7280;
+    --line: #E5DFD5;
+    --radius: 12px;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--text);
+    background: var(--paper);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 48px 20px; }
+  header.audit-hero {
+    background: radial-gradient(circle at 50% 40%, rgba(221,158,94,0.2), transparent 60%), var(--canopy);
+    color: #fff;
+    padding: 64px 20px;
+    border-radius: var(--radius);
+    margin-bottom: 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  header.audit-hero::before {
+    content: ""; position: absolute; inset: -10%;
+    background: radial-gradient(circle at 20% 30%, rgba(221,158,94,0.18), transparent 45%);
+    pointer-events: none;
+  }
+  .kicker { font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--saffron); font-weight: 700; margin-bottom: 12px; display: block; }
+  h1 { font-family: "Playfair Display", Georgia, serif; font-size: 40px; line-height: 1.15; margin-bottom: 16px; letter-spacing: -0.02em; }
+  .sub { font-size: 16px; opacity: 0.9; max-width: 620px; }
+  .meta { margin-top: 20px; font-size: 13px; color: rgba(255,255,255,0.85); }
+  .meta span { display: inline-block; margin-right: 16px; border-right: 1px solid rgba(255,255,255,0.4); padding-right: 16px; }
+  .meta span:last-child { border: none; margin-right: 0; padding-right: 0; }
+
+  h2 { font-family: "Playfair Display", Georgia, serif; font-size: 26px; margin: 48px 0 20px; color: var(--canopy); letter-spacing: -0.01em; }
+  h2 .num { display: inline-block; background: var(--saffron); color: #fff; border-radius: 6px; padding: 2px 10px; font-size: 14px; margin-right: 10px; font-weight: 700; }
+  p { margin-bottom: 16px; color: #333; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--saffron-deep); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; }
+  tr:nth-child(even) td { background: rgba(255,255,255,0.7); }
+  .tag { display: inline-block; background: #F2E9DC; color: var(--saffron-deep); font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 4px; margin-right: 6px; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 24px 0; }
+  @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } h1 { font-size: 28px; } }
+
+  .card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; margin-bottom: 24px; }
+  .card h3 { margin-bottom: 12px; font-size: 17px; color: var(--canopy); }
+  .rec-list li { margin-bottom: 10px; padding-left: 20px; position: relative; }
+  .rec-list li::before { content: "▹"; position: absolute; left: 0; color: var(--saffron-deep); font-weight: 700; }
+  .footer-note { margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+  .badge { display: inline-block; background: var(--canopy); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 20px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 12px; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="audit-hero">
+    <span class="badge">noindex · nofollow · design concept</span>
+    <span class="kicker">Market Positioning & SEO Audit</span>
+    <h1>The Mango Villa</h1>
+    <div class="sub">A working Alphonso mango orchard homestay on Nachane Road, Ratnagiri — editorial repositioning, seasonal SEO, and direct-booking blueprint.</div>
+    <div class="meta">
+      <span>Property: The Mango Villa</span>
+      <span>Location: Ratnagiri, Maharashtra</span>
+      <span>Tier: Mid-range homestay ($$)</span>
+      <span>Status: Concept (noindex/nofollow)</span>
+    </div>
+  </header>
+
+  <section>
+    <h2><span class="num">01</span>Executive Summary</h2>
+    <p>The Mango Villa is a family-run homestay on Nachane Road, Ratnagiri, set within a working Alphonso mango orchard. Ratnagiri is the Alphonso mango capital of India and a growing coastal-getaway destination for Mumbai/Pune travelers, but the property has no meaningful independent digital presence beyond listing sites and WhatsApp inquiries.</p>
+    <p>This concept site is a single-page editorial experience: a pinned "walk through the mango canopy" hero, botanical branch linework, saffron bloom, a 58vh culinary interlude, staggered suite reveals, and a floating booking dock with drawer. It is intentionally <code>noindex, nofollow</code> — a design pitch, not a public launch — so this audit treats it as a conversion and positioning blueprint for when the property goes live.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">02</span>Market Positioning</h2>
+    <table>
+      <thead><tr><th>Dimension</th><th>Assessment</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Primary segment</strong></td><td>Mumbai/Pune weekenders, mango-season travelers (March–June), slow-tourism couples</td></tr>
+        <tr><td><strong>Secondary segment</strong></td><td>Workation travelers, small family reunions, Alphonso food-tourism guests</td></tr>
+        <tr><td><strong>Price tier</strong></td><td>Mid-range homestay ($$)</td></tr>
+        <tr><td><strong>Differentiator</strong></td><td>Working mango orchard, Alphonso season immersion, family-run hospitality, Konkan coastal setting</td></tr>
+        <tr><td><strong>Competitive set</strong></td><td>Ratnagiri homestays, Goa beach resorts, Konkan farm-stays, Airbnb in Ratnagiri</td></tr>
+        <tr><td><strong>Weakness vs. comp set</strong></td><td>No independent website; discovery depends on OTAs, WhatsApp word-of-mouth, listing sites</td></tr>
+        <tr><td><strong>Opportunity</strong></td><td>Own "Alphonso season retreat" narrative; direct WhatsApp + IPMS247 booking; seasonal mango-tourism content</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>SEO Audit (pre-launch readiness)</h2>
+    <table>
+      <thead><tr><th>Element</th><th>Status</th><th>Recommendation</th></tr></thead>
+      <tbody>
+        <tr><td>Indexing</td><td>Intentionally noindex, nofollow</td><td>Flip to indexable on public launch; keep disclaimer</td></tr>
+        <tr><td>Title tags</td><td>Concept present</td><td>"The Mango Villa — Alphonso Mango Orchard Homestay, Ratnagiri"</td></tr>
+        <tr><td>Meta descriptions</td><td>Concept present</td><td>150–160 char, Ratnagiri + mango orchard + family homestay</td></tr>
+        <tr><td>H1</td><td>Concept present</td><td>One H1: "An orchard sanctuary in the heart of Ratnagiri"</td></tr>
+        <tr><td>Image alt text</td><td>Concept present</td><td>Descriptive alt with villa/mango/orchard context</td></tr>
+        <tr><td>Schema.org</td><td>None</td><td>Add Hotel, LodgingBusiness, Offer, BreadcrumbList on launch</td></tr>
+        <tr><td>Page speed</td><td>Optimized (WebP, responsive)</td><td>Keep sharp pipeline; preload hero image</td></tr>
+        <tr><td>Mobile usability</td><td>Tested (390×844)</td><td>No horizontal overflow; dock stacks to 2-column</td></tr>
+        <tr><td>Local SEO</td><td>Not started</td><td>Google Business Profile, Ratnagiri tourism directories</td></tr>
+      </tbody>
+    </table>
+    <div class="card">
+      <h3>Seasonal SEO opportunity</h3>
+      <ul class="rec-list">
+        <li><strong>Alphonso season (March–June):</strong> "mango farm stay Ratnagiri", "Alphonso orchard homestay", "Ratnagiri mango season resort"</li>
+        <li><strong>Off-season (July–February):</strong> "Konkan weekend getaway", "Ratnagiri beach homestay", "monsoon stay Ratnagiri"</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span>Conversion & UX (concept verified)</h2>
+    <ul class="rec-list">
+      <li><strong>Honest two-step booking handoff</strong> — live IPMS247 engine OR prefilled WhatsApp (<code>+91 84229 26232</code>), never a dead-end "book now".</li>
+      <li><strong>Floating booking dock</strong> — persistent check-in/check-out/guests; drawer opens with today +7/+9 defaults, one-night minimum validation.</li>
+      <li><strong>Guest/room state</strong> — adults/children/room selection carried into WhatsApp prefill and IPMS247 submit.</li>
+      <li><strong>Drawer UX</strong> — scroll lock, Escape/backdrop close, focus trap and focus return, Tab cycling.</li>
+      <li><strong>Reduced motion</strong> — static hero (no pin), visible headings, reset parallax.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span>Recommended Next Steps (public launch)</h2>
+    <ol class="rec-list">
+      <li>Remove <code>noindex, nofollow</code>; add self-referencing canonical.</li>
+      <li>Create Google Business Profile; list on Ratnagiri/Konkan tourism directories.</li>
+      <li>Publish 4–6 seasonal journal posts (Alphonso season, monsoon Konkan, Ganpatipule day trip).</li>
+      <li>Add Hotel + LodgingBusiness + Offer schema; breadcrumb schema.</li>
+      <li>Connect WhatsApp Business API for inquiry tracking.</li>
+      <li>Set up IPMS247 rates/availability sync; test booking engine handoff.</li>
+      <li>Add guest-review section and cancellation policy page.</li>
+      <li>Compress all imagery via the existing <code>tools/build-images.mjs</code> sharp pipeline.</li>
+    </ol>
+  </section>
+
+  <div class="footer-note">
+    This is an independent design concept, not the official The Mango Villa website. Intentionally noindex, nofollow. All photography and property details belong to The Mango Villa. Prepared November 2026.
+  </div>
+</div>
+
+</body>
+</html>
