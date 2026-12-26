@@ -7,7 +7,7 @@ An independent, single-page editorial concept for **The Mango Villa**, a family-
 With Node.js 22+ installed:
 
 ```bash
-cd mango-villa
+cd mangovilla
 node server.mjs
 ```
 
@@ -39,7 +39,7 @@ No payment is taken in this concept. Availability and rates must always be confi
 ## Structure
 
 ```
-mango-villa/
+mangovilla/
 ├─ index.html
 ├─ server.mjs                 # dependency-free preview server (port 8901)
 ├─ start-concept.bat
@@ -59,7 +59,7 @@ mango-villa/
 Originals were downloaded from the property's WordPress media library into `assets/img-src/`. Regenerate the responsive set from the repository root with:
 
 ```bash
-node mango-villa/tools/build-images.mjs
+node mangovilla/tools/build-images.mjs
 ```
 
 The script uses the workspace's existing `sharp` install and writes WebP variants plus JPG fallbacks into `assets/img/` (hero, founders' frame, estate band, four suites, dining interlude, six field notes, social cover).
