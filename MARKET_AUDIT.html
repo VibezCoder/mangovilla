@@ -45,6 +45,7 @@
   .meta { margin-top: 20px; font-size: 13px; color: rgba(255,255,255,0.85); }
   .meta span { display: inline-block; margin-right: 16px; border-right: 1px solid rgba(255,255,255,0.4); padding-right: 16px; }
   .meta span:last-child { border: none; margin-right: 0; padding-right: 0; }
+  .meta a { color: #f3cfa4; }
 
   h2 { font-family: "Playfair Display", Georgia, serif; font-size: 26px; margin: 48px 0 20px; color: var(--canopy); letter-spacing: -0.01em; }
   h2 .num { display: inline-block; background: var(--saffron); color: #fff; border-radius: 6px; padding: 2px 10px; font-size: 14px; margin-right: 10px; font-weight: 700; }
@@ -71,21 +72,28 @@
 <div class="wrap">
   <header class="audit-hero">
     <span class="badge">noindex · nofollow · design concept</span>
-    <span class="kicker">Market Positioning & SEO Audit</span>
+    <span class="kicker">Market Positioning &amp; SEO Audit</span>
     <h1>The Mango Villa</h1>
     <div class="sub">A working Alphonso mango orchard homestay on Nachane Road, Ratnagiri — editorial repositioning, seasonal SEO, and direct-booking blueprint.</div>
     <div class="meta">
       <span>Property: The Mango Villa</span>
       <span>Location: Ratnagiri, Maharashtra</span>
       <span>Tier: Mid-range homestay ($$)</span>
-      <span>Status: Concept (noindex/nofollow)</span>
+      <span>Checked 26 Dec 2026 · Measured 28 Dec 2026</span>
+      <span>Status: Independent design proposal</span>
+    </div>
+    <div class="meta">
+      <span>Method: <a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/audit-methodology.md">audit methodology</a></span>
+      <span>Raw data: <a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/site-audits-2026-12-28/official/mangovilla.json">desktop JSON</a></span>
+      <span><a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/site-audits-2026-12-28/official/mangovilla-mobile.json">phone JSON</a></span>
     </div>
   </header>
 
   <section>
     <h2><span class="num">01</span>Executive Summary</h2>
-    <p>The Mango Villa is a family-run homestay on Nachane Road, Ratnagiri, set within a working Alphonso mango orchard. Ratnagiri is the Alphonso mango capital of India and a growing coastal-getaway destination for Mumbai/Pune travelers, but the property has no meaningful independent digital presence beyond listing sites and WhatsApp inquiries.</p>
-    <p>This concept site is a single-page editorial experience: a pinned "walk through the mango canopy" hero, botanical branch linework, saffron bloom, a 58vh culinary interlude, staggered suite reveals, and a floating booking dock with drawer. It is intentionally <code>noindex, nofollow</code> — a design pitch, not a public launch — so this audit treats it as a conversion and positioning blueprint for when the property goes live.</p>
+    <p>The Mango Villa is a family-run homestay on Nachane Road, Ratnagiri, set around a working Alphonso mango orchard. Its strongest public narrative is "home-like surroundings", personally managed hospitality and in-city peacefulness. <strong>Correction:</strong> an earlier version of this audit said the property had no meaningful independent digital presence. That was wrong — the official site exists at <a href="https://themangovillas.com/">themangovillas.com</a>, with room categories and a direct IPMS247 booking engine. It is, however, thin, heavy (6.5 MB) and technically untidy.</p>
+    <p>Public search evidence indicates strong OTA and review visibility: a MakeMyTrip snippet shows 4.48/5 from 202 reviews, and Tripadvisor shows 4/5, ranked #2 of 31 Ratnagiri B&amp;Bs in the result excerpt, with 410 photos. These are dated snapshots, not live guarantees.</p>
+    <p>This concept site is a single-page editorial experience: a pinned "walk through the mango canopy" hero, botanical branch linework, saffron bloom, a 58vh culinary interlude, staggered suite reveals, and a floating booking dock with drawer. It is intentionally <code>noindex, nofollow</code> — a design pitch, not a public launch — so this audit treats it as a conversion and positioning blueprint for the official site.</p>
   </section>
 
   <section>
@@ -93,31 +101,38 @@
     <table>
       <thead><tr><th>Dimension</th><th>Assessment</th></tr></thead>
       <tbody>
-        <tr><td><strong>Primary segment</strong></td><td>Mumbai/Pune weekenders, mango-season travelers (March–June), slow-tourism couples</td></tr>
-        <tr><td><strong>Secondary segment</strong></td><td>Workation travelers, small family reunions, Alphonso food-tourism guests</td></tr>
+        <tr><td><strong>Primary segment</strong></td><td>Mumbai/Pune weekenders, mango-season travellers (March–June), slow-tourism couples</td></tr>
+        <tr><td><strong>Secondary segment</strong></td><td>Workation travellers, small family reunions, Alphonso food-tourism guests</td></tr>
         <tr><td><strong>Price tier</strong></td><td>Mid-range homestay ($$)</td></tr>
-        <tr><td><strong>Differentiator</strong></td><td>Working mango orchard, Alphonso season immersion, family-run hospitality, Konkan coastal setting</td></tr>
-        <tr><td><strong>Competitive set</strong></td><td>Ratnagiri homestays, Goa beach resorts, Konkan farm-stays, Airbnb in Ratnagiri</td></tr>
-        <tr><td><strong>Weakness vs. comp set</strong></td><td>No independent website; discovery depends on OTAs, WhatsApp word-of-mouth, listing sites</td></tr>
-        <tr><td><strong>Opportunity</strong></td><td>Own "Alphonso season retreat" narrative; direct WhatsApp + IPMS247 booking; seasonal mango-tourism content</td></tr>
+        <tr><td><strong>Differentiator</strong></td><td>Working mango orchard, Alphonso season immersion, family-run hospitality, in-city peacefulness on Nachane Road, Konkan coastal setting</td></tr>
+        <tr><td><strong>Competitive set</strong></td><td>Villa Mangoes &amp; Seashells (Ganeshgule/Ratnagiri); Atithi Parinay (Ratnagiri); The Fern Samali Resort Dapoli (Dapoli, Ratnagiri district). Named for context only — no competitor website was audited and no competitor metric is claimed.</td></tr>
+        <tr><td><strong>Weakness vs. comp set</strong></td><td>Official site is thin and heavy (6.5 MB, 132 requests, 15 outside services), empty H1, 64-character generic title, 66-character description, no social cards or structured data, 0 of 61 images load on scroll, 18 without descriptive alt text, and an invalid reCAPTCHA key</td></tr>
+        <tr><td><strong>Opportunity</strong></td><td>Own "Alphonso season retreat" narrative; publish explicit room comparisons and direct-booking benefits; seasonal orchard/monsoon content; review-response routine</td></tr>
       </tbody>
     </table>
   </section>
 
   <section>
-    <h2><span class="num">03</span>SEO Audit (pre-launch readiness)</h2>
+    <h2><span class="num">03</span>Official Website Audit (28 December 2026)</h2>
+    <p>Home page measured once per device in Chrome with an empty cache: desktop 1440 px wide, phone 390 px wide emulating an Android phone. Lab snapshot, not field data.</p>
     <table>
-      <thead><tr><th>Element</th><th>Status</th><th>Recommendation</th></tr></thead>
+      <thead><tr><th>Element</th><th>Finding</th><th>Recommendation</th></tr></thead>
       <tbody>
-        <tr><td>Indexing</td><td>Intentionally noindex, nofollow</td><td>Flip to indexable on public launch; keep disclaimer</td></tr>
-        <tr><td>Title tags</td><td>Concept present</td><td>"The Mango Villa — Alphonso Mango Orchard Homestay, Ratnagiri"</td></tr>
-        <tr><td>Meta descriptions</td><td>Concept present</td><td>150–160 char, Ratnagiri + mango orchard + family homestay</td></tr>
-        <tr><td>H1</td><td>Concept present</td><td>One H1: "An orchard sanctuary in the heart of Ratnagiri"</td></tr>
-        <tr><td>Image alt text</td><td>Concept present</td><td>Descriptive alt with villa/mango/orchard context</td></tr>
-        <tr><td>Schema.org</td><td>None</td><td>Add Hotel, LodgingBusiness, Offer, BreadcrumbList on launch</td></tr>
-        <tr><td>Page speed</td><td>Optimized (WebP, responsive)</td><td>Keep sharp pipeline; preload hero image</td></tr>
-        <tr><td>Mobile usability</td><td>Tested (390×844)</td><td>No horizontal overflow; dock stacks to 2-column</td></tr>
-        <tr><td>Local SEO</td><td>Not started</td><td>Google Business Profile, Ratnagiri tourism directories</td></tr>
+        <tr><td>Title tag</td><td>"Hotel in Ratnagiri | Best Hotel in Maharashtra - The Mango Villa" (64 characters) — generic, long, no orchard/homestay hook</td><td>Rewrite to about 60 characters around "Alphonso Mango Orchard Homestay, Ratnagiri"</td></tr>
+        <tr><td>Meta description</td><td>"The Mango Villa is one of the Best Hotel in Ratnagiri, Maharashtra" (66 characters) — under-length, no offer or call to action</td><td>Expand to 150–160 characters with orchard, homestay and location</td></tr>
+        <tr><td>Canonical &amp; indexing</td><td>Canonical set to https://themangovillas.com/; indexable (no robots meta)</td><td>Maintain on the official site; the concept stays noindex until approved</td></tr>
+        <tr><td>Phone display</td><td>"width=device-width" without initial-scale</td><td>Add initial-scale=1</td></tr>
+        <tr><td>Social cards</td><td>None (no Open Graph or Twitter tags)</td><td>Add title, description and image</td></tr>
+        <tr><td>H1 &amp; headings</td><td>One H1 element with empty text; 9 H2 and 4 H3</td><td>Put real text in the H1</td></tr>
+        <tr><td>Structured data</td><td>None</td><td>Add Hotel/LodgingBusiness/Offer schema</td></tr>
+        <tr><td>Page weight &amp; speed</td><td>6,540 KB desktop / 6,502 KB phone in 132 requests. FCP 0.50 s / 0.57 s; LCP 3.3 s / 3.0 s (a late-rendered <code>DIV</code>); layout shift 0.018 / 0.048; main-thread blocking 613 ms / 640 ms; TTFB 0.44 s / 0.51 s; no sideways scrolling</td><td>Cut image weight and fix reCAPTCHA</td></tr>
+        <tr><td>Heavy images</td><td>Room photographs served at full size: 02-Super-Deluxe-Room 490 KB, Deluxe-Room2 463 KB, 01-Premium-Deluxe-Room2 428 KB, explore.jpg 412 KB (loaded as styling), Deluxe-Room1 382 KB; plus a 359 KB reCAPTCHA script</td><td>Recompress to WebP at display size</td></tr>
+        <tr><td>Image alt text &amp; loading</td><td>61 images; 6 have no alt attribute and 18 have no descriptive alt text; 0 load on scroll; 18 give no width and height</td><td>Add descriptive alt and dimensions; lazy-load below-fold pictures</td></tr>
+        <tr><td>Outside services</td><td>15 hosts: live.ipms247.com (13 requests), Google Fonts, Tag Manager, Analytics, Ads/DoubleClick, Tripadvisor widgets, jQuery CDN, reCAPTCHA</td><td>Confirm the ad tags are intended; trim widgets and iframes (4)</td></tr>
+        <tr><td>Visible content</td><td>387 words desktop / 300 phone; 54 links (31 internal, 23 external); room categories (Deluxe, Super Deluxe, Premium Deluxe), amenities, guest commentary</td><td>Publish explicit room comparisons, cancellation/policies and direct-booking benefits</td></tr>
+        <tr><td>Conversion path</td><td>IPMS247 booking engine detected (live.ipms247.com/booking/book-rooms-themangovilla); 5 "Book Now" labels plus "Check Availability"; tel:+918422926232; mailto:info@themangovillas.com; no WhatsApp link; 1 form and 4 embedded frames. Not submitted or tested</td><td>Make the direct-booking benefit explicit; add a WhatsApp option if desired</td></tr>
+        <tr><td>Script error</td><td>Both widths: "Invalid site key or not loaded in api.js…" — the reCAPTCHA on the page/contact form is misconfigured</td><td>Fix the site key and test the form</td></tr>
+        <tr><td>Review signals</td><td>MakeMyTrip snippet: 4.48/5 from 202 reviews (location 4.4, cleanliness 4.7, value 4.3, food 4.2, facilities 4.2, check-in 4.6). Tripadvisor excerpt: 4/5, #2 of 31 Ratnagiri B&amp;Bs/inns, 410 photos; no trustworthy review count exposed, so none is reported</td><td>Live-validate before use; sample reviews by segment</td></tr>
       </tbody>
     </table>
     <div class="card">
@@ -125,37 +140,59 @@
       <ul class="rec-list">
         <li><strong>Alphonso season (March–June):</strong> "mango farm stay Ratnagiri", "Alphonso orchard homestay", "Ratnagiri mango season resort"</li>
         <li><strong>Off-season (July–February):</strong> "Konkan weekend getaway", "Ratnagiri beach homestay", "monsoon stay Ratnagiri"</li>
+        <li>No dated property-specific festive campaign or occupancy calendar was retrieved on 26 December. Seasonality is a market hypothesis, not demonstrated property demand.</li>
       </ul>
     </div>
   </section>
 
   <section>
-    <h2><span class="num">04</span>Conversion & UX (concept verified)</h2>
+    <h2><span class="num">04</span>Conversion &amp; UX (concept verified)</h2>
     <ul class="rec-list">
-      <li><strong>Honest two-step booking handoff</strong> — live IPMS247 engine OR prefilled WhatsApp (<code>+91 84229 26232</code>), never a dead-end "book now".</li>
-      <li><strong>Floating booking dock</strong> — persistent check-in/check-out/guests; drawer opens with today +7/+9 defaults, one-night minimum validation.</li>
+      <li><strong>Honest two-step booking handoff</strong> — live IPMS247 engine OR WhatsApp (<code>+91 84229 26232</code>), never a dead-end "book now".</li>
+      <li><strong>Floating booking dock</strong> — persistent check-in/check-out/guests; drawer opens with today +7/+9 defaults and one-night minimum validation.</li>
       <li><strong>Guest/room state</strong> — adults/children/room selection carried into WhatsApp prefill and IPMS247 submit.</li>
       <li><strong>Drawer UX</strong> — scroll lock, Escape/backdrop close, focus trap and focus return, Tab cycling.</li>
       <li><strong>Reduced motion</strong> — static hero (no pin), visible headings, reset parallax.</li>
+      <li><strong>Concept page status</strong> — deliberately <code>noindex, nofollow</code>; has a real H1, 150–160-character description, LodgingBusiness structured data and social cards for when it is approved for public use.</li>
     </ul>
   </section>
 
   <section>
-    <h2><span class="num">05</span>Recommended Next Steps (public launch)</h2>
-    <ol class="rec-list">
-      <li>Remove <code>noindex, nofollow</code>; add self-referencing canonical.</li>
-      <li>Create Google Business Profile; list on Ratnagiri/Konkan tourism directories.</li>
-      <li>Publish 4–6 seasonal journal posts (Alphonso season, monsoon Konkan, Ganpatipule day trip).</li>
-      <li>Add Hotel + LodgingBusiness + Offer schema; breadcrumb schema.</li>
-      <li>Connect WhatsApp Business API for inquiry tracking.</li>
-      <li>Set up IPMS247 rates/availability sync; test booking engine handoff.</li>
-      <li>Add guest-review section and cancellation policy page.</li>
-      <li>Compress all imagery via the existing <code>tools/build-images.mjs</code> sharp pipeline.</li>
-    </ol>
+    <h2><span class="num">05</span>Three Comparable Properties</h2>
+    <p>Chosen on 28 December 2026 for location and segment overlap. Named for context only; no competitor website was audited and no competitor metric is claimed.</p>
+    <table>
+      <thead><tr><th>Property</th><th>Where</th><th>Why it is comparable</th></tr></thead>
+      <tbody>
+        <tr><td>Villa Mangoes &amp; Seashells</td><td>Ganeshgule / Ratnagiri</td><td>Small Konkan boutique stay with a similar coastal-garden positioning.</td></tr>
+        <tr><td>Atithi Parinay</td><td>Ratnagiri</td><td>Established homestay-style Konkan property competing for the same leisure guests.</td></tr>
+        <tr><td>The Fern Samali Resort Dapoli</td><td>Dapoli, Ratnagiri district</td><td>Mid-upscale Konkan resort drawing the same Mumbai/Pune weekend market.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span>Recommended Next Steps, Scored</h2>
+    <p>Impact (1–5) is the expected effect on discovery, conversion or trust; effort (1–5) runs from today's content edit (1) to a vendor-led change (5). Score = Impact × (6 − Effort): 20–25 do first (30 days), 12–19 schedule (30–90 days), 11 or less later.</p>
+    <table>
+      <thead><tr><th>Action</th><th>Impact</th><th>Effort</th><th>Score</th></tr></thead>
+      <tbody>
+        <tr><td>Rewrite the title to about 60 characters and expand the 66-character meta description with the orchard/homestay story</td><td>4</td><td>1</td><td>20 — do first</td></tr>
+        <tr><td>Put real text in the empty H1</td><td>4</td><td>1</td><td>20 — do first</td></tr>
+        <tr><td>Recompress the five 380–490 KB room/explore images and let below-fold images load on scroll</td><td>5</td><td>2</td><td>20 — do first</td></tr>
+        <tr><td>Fix the invalid reCAPTCHA site key and test the contact form</td><td>4</td><td>1</td><td>20 — do first</td></tr>
+        <tr><td>Add descriptive alt text to the 18 images lacking it and width/height dimensions</td><td>3</td><td>2</td><td>12 — schedule</td></tr>
+        <tr><td>Add Open Graph/Twitter cards and Hotel/LodgingBusiness/Offer structured data</td><td>3</td><td>2</td><td>12 — schedule</td></tr>
+        <tr><td>Publish explicit room comparisons, cancellation/policies and direct-booking benefits</td><td>4</td><td>2</td><td>16 — schedule</td></tr>
+        <tr><td>Add seasonal content (Alphonso season, monsoon Konkan) and a Google Business Profile</td><td>4</td><td>3</td><td>12 — schedule</td></tr>
+        <tr><td>Confirm why ad tags (googlesyndication/doubleclick) load on the site and trim 4 iframes/outside services</td><td>3</td><td>3</td><td>9 — later</td></tr>
+        <tr><td>Sample reviews by segment and respond consistently</td><td>3</td><td>3</td><td>9 — later</td></tr>
+      </tbody>
+    </table>
+    <p>Before any public use of the concept, the property still needs to approve the photos and text, confirm room names and rates, and decide whether the concept replaces or feeds the official site. Do not remove <code>noindex, nofollow</code> from the concept until that approval is given.</p>
   </section>
 
   <div class="footer-note">
-    This is an independent design concept, not the official The Mango Villa website. Intentionally noindex, nofollow. All photography and property details belong to The Mango Villa. Prepared November 2026.
+    This is an independent design proposal, not the official The Mango Villa website. Intentionally noindex, nofollow. All photography and property details belong to The Mango Villa. Research 26 December 2026; speed and page checks measured 28 December 2026. Shared definitions and limits: docs/research/audit-methodology.md. Raw measurements: docs/research/site-audits-2026-12-28/official/mangovilla.json and mangovilla-mobile.json.
   </div>
 </div>
 
